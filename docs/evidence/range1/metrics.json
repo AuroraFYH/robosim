@@ -1,0 +1,383 @@
+{
+  "wall": 2.0245852300004117,
+  "sim": 2.0,
+  "rtf": 0.9878566584226208,
+  "frames": {
+    "t01_view_origin": "world",
+    "camera_infra1_optical_frame": "base_link",
+    "camera_infra2_optical_frame": "base_link",
+    "camera_color_optical_frame": "base_link",
+    "camera_depth_optical_frame": "base_link",
+    "camera_imu_frame": "base_link"
+  },
+  "topics": {
+    "gt_imu": {
+      "n": 201,
+      "sim_hz": 100.00000000000001,
+      "wall_hz": 99.27959417147339,
+      "max_ms": 10.0,
+      "min_ms": 10.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "clock": {
+      "n": 201,
+      "sim_hz": 100.00000000000001,
+      "wall_hz": 99.27959417147339,
+      "max_ms": 10.0,
+      "min_ms": 10.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "aligned_depth_to_color": {
+      "n": 60,
+      "sim_hz": 30.010172939979654,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "aligned_depth_to_color_info": {
+      "n": 60,
+      "sim_hz": 30.010172939979654,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0,
+      "unmatched": 0
+    },
+    "imu": {
+      "n": 401,
+      "sim_hz": 200.00000000000003,
+      "wall_hz": 198.0652600137355,
+      "max_ms": 5.0,
+      "min_ms": 5.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "gt": {
+      "n": 200,
+      "sim_hz": 100.00000000000001,
+      "wall_hz": 98.78566584226209,
+      "max_ms": 10.0,
+      "min_ms": 10.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "infra1": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "infra1_info": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0,
+      "unmatched": 0
+    },
+    "infra2": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "infra2_info": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0,
+      "unmatched": 0
+    },
+    "color": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "color_info": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0,
+      "unmatched": 0
+    },
+    "depth": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0
+    },
+    "depth_info": {
+      "n": 60,
+      "sim_hz": 29.99491611591256,
+      "wall_hz": 29.635699752678626,
+      "max_ms": 34.0,
+      "min_ms": 33.0,
+      "nonpositive": 0,
+      "gaps": 0,
+      "unmatched": 0
+    },
+    "path": {
+      "n": 10,
+      "sim_hz": 5.0,
+      "wall_hz": 4.939283292113104,
+      "max_ms": 200.0,
+      "min_ms": 200.0,
+      "nonpositive": 0,
+      "gaps": 0
+    }
+  },
+  "infra1_infra2": {
+    "common": 60,
+    "unmatched": 0
+  },
+  "color_depth": {
+    "common": 60,
+    "unmatched": 0
+  },
+  "imu_mean": [
+    0.005952093227604079,
+    0.0229006691298502,
+    9.833272105750321,
+    0.0001519816415417017,
+    -0.001321501251947191,
+    0.0015849448887515058
+  ],
+  "imu_std": [
+    0.020496359897629712,
+    0.02059424687603392,
+    0.019910921913463726,
+    0.0018760261264390108,
+    0.001975862224720711,
+    0.001940773647245235
+  ],
+  "orientation_flag": -1.0,
+  "aligned_depth_to_color": [
+    "32FC1",
+    "camera_color_optical_frame",
+    640,
+    480,
+    1.0000005960464478
+  ],
+  "infra1": [
+    "mono8",
+    "camera_infra1_optical_frame",
+    640,
+    480,
+    91.5
+  ],
+  "infra2": [
+    "mono8",
+    "camera_infra2_optical_frame",
+    640,
+    480,
+    96.5
+  ],
+  "color": [
+    "rgb8",
+    "camera_color_optical_frame",
+    640,
+    480,
+    90.0
+  ],
+  "depth": [
+    "32FC1",
+    "camera_depth_optical_frame",
+    640,
+    480,
+    1.0000005960464478
+  ],
+  "disparity_px": [
+    19.2445068359375,
+    0.00012969970703125
+  ],
+  "vertical_abs_px": 0.00897979736328125,
+  "gt_xyz": [
+    5.819999999968164,
+    5.59473103118877e-09,
+    0.13982676976018146
+  ],
+  "graph": {
+    "/camera/camera/aligned_depth_to_color/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/camera/camera/aligned_depth_to_color/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/camera/camera/color/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/camera/camera/color/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/camera/camera/depth/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/camera/camera/depth/image_rect_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/camera/camera/imu": [
+      "sensor_msgs/msg/Imu"
+    ],
+    "/camera/camera/infra1/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/camera/camera/infra1/image_rect_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/camera/camera/infra2/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/camera/camera/infra2/image_rect_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/clock": [
+      "rosgraph_msgs/msg/Clock"
+    ],
+    "/cmd_vel": [
+      "geometry_msgs/msg/Twist"
+    ],
+    "/gazebo/link_states": [
+      "gazebo_msgs/msg/LinkStates"
+    ],
+    "/gazebo/model_states": [
+      "gazebo_msgs/msg/ModelStates"
+    ],
+    "/ground_truth/imu_odom": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/ground_truth/odom": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/ground_truth/path": [
+      "nav_msgs/msg/Path"
+    ],
+    "/parameter_events": [
+      "rcl_interfaces/msg/ParameterEvent"
+    ],
+    "/performance_metrics": [
+      "gazebo_msgs/msg/PerformanceMetrics"
+    ],
+    "/rosout": [
+      "rcl_interfaces/msg/Log"
+    ],
+    "/rover/limited_cmd_vel": [
+      "geometry_msgs/msg/Twist"
+    ],
+    "/sim/color/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/sim/color/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/sim/color/image_raw/compressed": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/color/image_raw/compressedDepth": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/color/image_raw/theora": [
+      "theora_image_transport/msg/Packet"
+    ],
+    "/sim/depth/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/sim/depth/depth/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/sim/depth/depth/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/sim/depth/depth/image_raw/compressed": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/depth/depth/image_raw/compressedDepth": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/depth/depth/image_raw/theora": [
+      "theora_image_transport/msg/Packet"
+    ],
+    "/sim/depth/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/sim/depth/image_raw/compressed": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/depth/image_raw/compressedDepth": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/depth/image_raw/theora": [
+      "theora_image_transport/msg/Packet"
+    ],
+    "/sim/depth/points": [
+      "sensor_msgs/msg/PointCloud2"
+    ],
+    "/sim/imu": [
+      "sensor_msgs/msg/Imu"
+    ],
+    "/sim/stereo/infra1/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/sim/stereo/infra1/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/sim/stereo/infra1/image_raw/compressed": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/stereo/infra1/image_raw/compressedDepth": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/stereo/infra1/image_raw/theora": [
+      "theora_image_transport/msg/Packet"
+    ],
+    "/sim/stereo/infra2/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/sim/stereo/infra2/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/sim/stereo/infra2/image_raw/compressed": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/stereo/infra2/image_raw/compressedDepth": [
+      "sensor_msgs/msg/CompressedImage"
+    ],
+    "/sim/stereo/infra2/image_raw/theora": [
+      "theora_image_transport/msg/Packet"
+    ],
+    "/sim/truth": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/tf": [
+      "tf2_msgs/msg/TFMessage"
+    ],
+    "/tf_static": [
+      "tf2_msgs/msg/TFMessage"
+    ]
+  }
+}

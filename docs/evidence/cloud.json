@@ -1,0 +1,9 @@
+{
+  "frame": "camera_depth_optical_frame",
+  "size": [
+    640,
+    480
+  ],
+  "valid": 196060,
+  "z_mae_m": 0.0
+}

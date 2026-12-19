@@ -1,0 +1,16 @@
+# Translation in metres, then intrinsic sensor orientation via fixed-axis roll pitch yaw (rad).
+mount: [0.18, 0.0, 0.46, 0, 0, 0]
+baseline: 0.049910614
+stereo: {enabled: true, width: 640, height: 480, hz: 30, hfov: 1.388731222, offset_s: 0.0}
+color: {enabled: true, width: 640, height: 480, hz: 30, hfov: 0.97177584, offset_s: 0.0, pose: [0, 0.015, 0, 0, 0, 0]}
+depth: {enabled: true, width: 640, height: 480, hz: 30, hfov: 1.388731222, offset_s: 0.0, near: 0.2, far: 10.0}
+imu:
+  enabled: true
+  hz: 200
+  pose: [-0.015, -0.01, 0, 0, 0, 0]
+  offset_s: 0.0
+  seed: 42
+  # Each pair is [accelerometer, gyroscope]. White std per sample, walk std per sqrt(s).
+  ideal: {white: [0, 0], bias: [0, 0], walk: [0, 0]}
+  noisy: {white: [0.02, 0.002], bias: [0.015, 0.001], walk: [0.001, 0.0001]}
+truth_hz: 100

@@ -1,0 +1,39 @@
+{
+  "expected": {
+    "/camera/camera/color/camera_info": 139,
+    "/camera/camera/infra1/camera_info": 139,
+    "/camera/camera/imu": 929,
+    "/camera/camera/infra1/image_rect_raw": 139,
+    "/clock": 464,
+    "/ground_truth/odom": 464,
+    "/tf_static": 1,
+    "/camera/camera/aligned_depth_to_color/camera_info": 140,
+    "/camera/camera/depth/image_rect_raw": 140,
+    "/ground_truth/path": 23,
+    "/camera/camera/aligned_depth_to_color/image_raw": 140,
+    "/camera/camera/infra2/image_rect_raw": 139,
+    "/camera/camera/color/image_raw": 139,
+    "/camera/camera/depth/camera_info": 140,
+    "/camera/camera/infra2/camera_info": 139,
+    "/ground_truth/imu_odom": 464
+  },
+  "received": {
+    "/clock": 464,
+    "/tf_static": 1,
+    "/camera/camera/depth/camera_info": 140,
+    "/camera/camera/depth/image_rect_raw": 140,
+    "/camera/camera/infra1/camera_info": 139,
+    "/camera/camera/imu": 922,
+    "/camera/camera/infra1/image_rect_raw": 139,
+    "/ground_truth/odom": 464,
+    "/camera/camera/aligned_depth_to_color/camera_info": 140,
+    "/camera/camera/aligned_depth_to_color/image_raw": 140,
+    "/camera/camera/infra2/image_rect_raw": 139,
+    "/camera/camera/infra2/camera_info": 139,
+    "/ground_truth/imu_odom": 464,
+    "/camera/camera/color/camera_info": 139,
+    "/camera/camera/color/image_raw": 139,
+    "/ground_truth/path": 23
+  },
+  "clock_samples": 464
+}

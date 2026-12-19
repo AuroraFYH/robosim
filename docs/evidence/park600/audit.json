@@ -1,0 +1,68 @@
+{
+  "cpu": {
+    "mean": 243.017,
+    "minimum": 213.09999999999997,
+    "peak": 272.70000000000005,
+    "p95": 256.73499999999996
+  },
+  "rss": {
+    "mean": 983.455,
+    "minimum": 876.0,
+    "peak": 1079.0,
+    "p95": 1020.0999999999999
+  },
+  "available": {
+    "mean": 20997.905,
+    "minimum": 20587.0,
+    "peak": 21315.0,
+    "p95": 21234.2
+  },
+  "gpu": {
+    "mean": 32.25,
+    "minimum": 1.0,
+    "peak": 49.0,
+    "p95": 45.0
+  },
+  "vram": {
+    "mean": 175.005,
+    "minimum": 166.0,
+    "peak": 332.0,
+    "p95": 198.0
+  },
+  "infra1_infra2": [
+    0,
+    0
+  ],
+  "color_depth": [
+    0,
+    0
+  ],
+  "depth_aligned_depth_to_color": [
+    0,
+    0
+  ],
+  "gt_gt_imu": [
+    0,
+    0
+  ],
+  "color_color_info": [
+    0,
+    0
+  ],
+  "depth_depth_info": [
+    0,
+    0
+  ],
+  "infra1_infra1_info": [
+    0,
+    0
+  ],
+  "infra2_infra2_info": [
+    0,
+    0
+  ],
+  "aligned_depth_to_color_aligned_depth_to_color_info": [
+    0,
+    0
+  ]
+}

@@ -1,0 +1,7 @@
+drive_guard:
+  ros__parameters:
+    max_speed: 0.8
+    max_yaw_rate: 1.5
+    acceleration: 0.8
+    yaw_acceleration: 2.0
+    timeout: 0.7

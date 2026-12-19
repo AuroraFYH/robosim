@@ -1,0 +1,53 @@
+stdin is not a terminal device. Keyboard handling disabled.1797696750.959200 [42]       ros2: selected interface "lo" is not multicast-capable: disabling multicast
+[INFO] [1797696750.961542441] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1797696750.963390591] [rosbag2_storage]: Opened database '/tmp/t01-stage9-park-001/t01-stage9-park-001_0.db3' for READ_WRITE.
+[INFO] [1797696750.964132918] [rosbag2_recorder]: Listening for topics...
+[INFO] [1797696750.964146092] [rosbag2_recorder]: Event publisher thread: Starting
+[INFO] [1797696750.964190715] [rosbag2_recorder]: Recording...
+[INFO] [1797696750.964258620] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1797696750.974414521] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1797696750.976445084] [rosbag2_recorder]: Subscribed to topic '/camera/camera/infra1/image_rect_raw'
+[INFO] [1797696750.976984193] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1797696750.978085839] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1797696750.978602734] [rosbag2_recorder]: Subscribed to topic '/camera/camera/aligned_depth_to_color/camera_info'
+[INFO] [1797696750.979087353] [rosbag2_recorder]: Subscribed to topic '/camera/camera/depth/image_rect_raw'
+[INFO] [1797696750.979801928] [rosbag2_recorder]: Subscribed to topic '/ground_truth/path'
+[INFO] [1797696750.980477950] [rosbag2_recorder]: Subscribed to topic '/ground_truth/odom'
+[INFO] [1797696750.980884651] [rosbag2_recorder]: Subscribed to topic '/camera/camera/aligned_depth_to_color/image_raw'
+[INFO] [1797696750.981273972] [rosbag2_recorder]: Subscribed to topic '/camera/camera/infra2/image_rect_raw'
+[INFO] [1797696750.981633912] [rosbag2_recorder]: Subscribed to topic '/camera/camera/color/image_raw'
+[INFO] [1797696750.982047757] [rosbag2_recorder]: Subscribed to topic '/camera/camera/depth/camera_info'
+[INFO] [1797696750.982487379] [rosbag2_recorder]: Subscribed to topic '/camera/camera/infra2/camera_info'
+[INFO] [1797696750.982928017] [rosbag2_recorder]: Subscribed to topic '/ground_truth/imu_odom'
+[INFO] [1797696750.983346786] [rosbag2_recorder]: Subscribed to topic '/camera/camera/imu'
+[INFO] [1797696750.983758605] [rosbag2_recorder]: Subscribed to topic '/camera/camera/infra1/camera_info'
+[INFO] [1797696750.984223438] [rosbag2_recorder]: Subscribed to topic '/camera/camera/color/camera_info'
+[INFO] [1797696750.984236582] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1797696755.737746599] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1797696755.739424095] [rosbag2_recorder]: Event publisher thread: Exiting
+[INFO] [1797696755.739475222] [rosbag2_recorder]: Recording stopped
+
+Files:             t01-stage9-park-001_0.db3
+Bag size:          534.6 MiB
+Storage id:        sqlite3
+Duration:          4.640000000s
+Start:             Jan  1 1970 08:01:19.490000000 (79.490000000)
+End:               Jan  1 1970 08:01:24.130000000 (84.130000000)
+Messages:          3739
+Topic information: Topic: /camera/camera/color/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 139 | Serialization Format: cdr
+                   Topic: /camera/camera/infra1/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 139 | Serialization Format: cdr
+                   Topic: /camera/camera/imu | Type: sensor_msgs/msg/Imu | Count: 929 | Serialization Format: cdr
+                   Topic: /camera/camera/infra1/image_rect_raw | Type: sensor_msgs/msg/Image | Count: 139 | Serialization Format: cdr
+                   Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 464 | Serialization Format: cdr
+                   Topic: /ground_truth/odom | Type: nav_msgs/msg/Odometry | Count: 464 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+                   Topic: /camera/camera/aligned_depth_to_color/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 140 | Serialization Format: cdr
+                   Topic: /camera/camera/depth/image_rect_raw | Type: sensor_msgs/msg/Image | Count: 140 | Serialization Format: cdr
+                   Topic: /ground_truth/path | Type: nav_msgs/msg/Path | Count: 23 | Serialization Format: cdr
+                   Topic: /camera/camera/aligned_depth_to_color/image_raw | Type: sensor_msgs/msg/Image | Count: 140 | Serialization Format: cdr
+                   Topic: /camera/camera/infra2/image_rect_raw | Type: sensor_msgs/msg/Image | Count: 139 | Serialization Format: cdr
+                   Topic: /camera/camera/color/image_raw | Type: sensor_msgs/msg/Image | Count: 139 | Serialization Format: cdr
+                   Topic: /camera/camera/depth/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 140 | Serialization Format: cdr
+                   Topic: /camera/camera/infra2/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 139 | Serialization Format: cdr
+                   Topic: /ground_truth/imu_odom | Type: nav_msgs/msg/Odometry | Count: 464 | Serialization Format: cdr
+

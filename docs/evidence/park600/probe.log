@@ -1,0 +1,16 @@
+{'wall': 607.412131395, 'sim': 600.0, 'rtf': 0.9877971956569636, 'frames': {'camera_infra1_optical_frame': 'base_link', 'camera_infra2_optical_frame': 'base_link', 'camera_color_optical_frame': 'base_link', 'camera_depth_optical_frame': 'base_link', 'camera_imu_frame': 'base_link'}, 'infra1_infra2': {'common': 18001, 'unmatched': 0}, 'color_depth': {'common': 18000, 'unmatched': 0}, 'imu_mean': [-0.001025762498832996, 0.0007125353798908953, 9.80999840436217, -1.1164398836704164e-06, 7.209131689102647e-06, 0.010477074782179045], 'imu_std': [0.23596551280675976, 0.05144407891117828, 0.07181478169984268, 4.5703298889828394e-05, 0.001537837304332096, 0.07823161818444026], 'orientation_flag': np.float64(-1.0), 'infra1': ['mono8', 'camera_infra1_optical_frame', 640, 480, 150.0], 'infra2': ['mono8', 'camera_infra2_optical_frame', 640, 480, 150.0], 'color': ['rgb8', 'camera_color_optical_frame', 640, 480, 101.0], 'depth': ['32FC1', 'camera_depth_optical_frame', 640, 480, inf], 'aligned_depth_to_color': ['32FC1', 'camera_color_optical_frame', 640, 480, nan], 'gt_xyz': [-6.109324298205577, 0.00023846590490890824, 0.13982676976005307]}
+gt 60000 100.0 0 
+clock 59888 99.81 113 
+gt_imu 60000 100.0 0 
+imu 119998 200.0 0 
+infra1 18001 30.0 0 
+infra1_info 18001 30.0 0 0
+infra2 18001 30.0 0 
+infra2_info 18001 30.0 0 0
+color 18000 30.0 0 
+color_info 18000 30.0 0 0
+depth 18000 30.0 0 
+depth_info 18000 30.0 0 0
+aligned_depth_to_color 18000 30.0 0 
+aligned_depth_to_color_info 18000 30.0 0 0
+path 3000 5.0 0 
